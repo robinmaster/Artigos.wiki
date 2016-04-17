@@ -10,7 +10,7 @@ Aqui cada um tem seu gosto pessoal, e o que importa é além das cores, o equil�
 ![Capa para celular iphone taça de vinho](https://eagletechz.com.br/media/catalog/product/cache/1/thumbnail/9df78eab33525d08d6e5fb8d27136e95/c/a/capa_case_iphone_ta_a_de_vinho-nat.jpg)
 
 *  Como ele se encaixa no dispositivo
- A capa é bem ajustada, possui bordas laterais frontais para adequar com uma boa _**[película de vidro](http://bit.ly/1Vb0u4M)**_para seu celular?
+ A capa é bem ajustada, possui bordas laterais frontais para adequar com uma boa **[película de vidro](http://bit.ly/1Vb0u4M)** para seu celular?
 
 * Se um clipe de cinto é fornecido, como é que funciona? Se você pegar o lado de seu Smartphone no assento como você estão ficando fora de seu carro, por exemplo, o stress quebrá-lo, e se assim for, você pode colocar os componentes de volta juntos sem danos?
 
